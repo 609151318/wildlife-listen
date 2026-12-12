@@ -1,6 +1,6 @@
 # 自然声音试听室
 
-[打开在线试听室](https://609151318.github.io/wildlife-listen/) · [精选收藏](https://609151318.github.io/wildlife-listen/#saved) · [四声杜鹃](https://609151318.github.io/wildlife-listen/#cuckoo) · [浏览音频目录](audio/)
+[打开在线试听室](https://609151318.github.io/wildlife-listen/) · [真实通知模拟](https://609151318.github.io/wildlife-listen/#simulate) · [精选收藏](https://609151318.github.io/wildlife-listen/#saved) · [四声杜鹃](https://609151318.github.io/wildlife-listen/#cuckoo) · [浏览音频目录](audio/)
 
 共 116 段录音。点击页面上的名称即可试听，支持分组连播和本机收藏。下载完整仓库并解压后也可以打开 index.html，需保留相邻的 audio 文件夹。
 

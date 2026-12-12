@@ -1,8 +1,25 @@
 <!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>鸟鸣试听室 · 86 段鸟鸣与 30 段动物声音</title>
 <style>
 *{box-sizing:border-box}body{background:#f2f4f1;color:#162f32;font:15px -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}main{max-width:1040px;margin:auto;padding:32px 24px 60px}header,.ctrl,.tile,.play,footer{display:flex;align-items:center;gap:12px}header{justify-content:space-between;flex-wrap:wrap;margin-bottom:21px}h1{font-size:29px;letter-spacing:-.6px;margin:4px 0 6px}small,.muted{color:#5a7373;font-size:13px}button{cursor:pointer;border:0;background:none;color:inherit;font:inherit}button:focus-visible{outline:3px solid #f1984e}button:hover{filter:brightness(.93)}.ctrl button,footer button{background:#173f41;color:white;border-radius:25px;padding:11px 16px}#stop{color:#173f41;background:#e0e9e5}#grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{gap:0;border-radius:14px;background:white;box-shadow:0 1px 3px #11332d0c;border:1px solid #dce4e1;overflow:hidden}.tile:hover{border-color:#72ada0}.play{flex:1;padding:14px 4px 14px 15px;text-align:left;min-width:0}.round{background:#d8f3e9;color:#006756;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;flex-shrink:0}.mid{flex:1;min-width:0}.name{font-size:16px;font-weight:600}.num{font-size:12px;color:#748984;margin-right:9px;font-variant-numeric:tabular-nums}.wave{height:29px;display:flex;align-items:center;gap:2px;margin-top:5px}.wave i{flex:1;background:#9bbfb5;border-radius:3px}.on{background:#133e40;color:white;border-color:#133e40}.on .round,.ctrl .run{background:#6ce1b5;color:#143f40}.on small,.on .num{color:#b0dad0}.on i{background:#597f7c}.on .passed{background:#7affc5}.star{font-size:26px;color:#859b98;padding:13px}.fav{color:#e4981e}footer{margin-top:20px;justify-content:space-between;flex-wrap:wrap}footer button{font-size:13px}a{color:#276b65}details{margin-top:20px;color:#55716c;font-size:13px;line-height:2}summary{cursor:pointer}#msg{min-height:20px;color:#176f5f;font-size:14px}@media(max-width:790px){#grid{grid-template-columns:1fr}main{padding:18px 12px}.play{padding-left:10px}.name{font-size:15px}}
-nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}nav button{padding:8px 12px;border-radius:18px;background:#e0e9e5;font-size:14px}nav .active{color:white;background:#18695b}.tile[hidden]{display:none}header{background:#f2f4f1;position:sticky;top:0;z-index:4;padding:12px 0;margin-bottom:6px}main{padding-top:8px}#empty{padding:12px} .on{outline:2px solid #86dab2}aside{font-size:13px;line-height:1.8;color:#365954;margin-bottom:14px;padding:12px 16px;background:#e1eee7;border-radius:12px}em{font-size:12px;font-weight:500;font-style:normal;color:#087364;margin-left:10px;display:inline-block}.on em{color:#91eed1}nav button:first-child{font-weight:700}nav{gap:5px}nav button{font-size:13px;padding:8px 10px}.tile.pick:not(.on){background:#f3edff;border-color:#b59be4}.pick:not(.on) .round{background:#7043b8;color:white}.pick:not(.on) .wave i{background:#ac92d9}.why{font-size:12px;color:#64359f;margin-top:5px}.on .why{color:#e4cdff}nav button:first-child{color:#6533a8;background:#eee4ff}nav button:first-child.active{background:#693da8;color:white}.pick.on{outline:3px solid #b18af2}.tile:not(.pick) .why{display:none}.callwhy{font-size:12px;color:#446965;margin-top:5px}.on .callwhy{color:#c1ebdf}#animals{border-top:1px solid #d6dfda;padding-top:12px}#animals button:first-child{color:#13675a;background:#d3ebe1}#animals button.active{background:#18695b;color:white}</style><main><header><div><small>CODEX　 /　86 段鸟鸣　＋　30 段动物声音</small><h1>鸟鸣试听室</h1><div class=muted>浅紫色是推荐，☆ 是你的收藏。点鸟名试听，或点「本组连播」。</div></div><div class=ctrl><button id=all>▶　本组连播</button><button id=stop>■　停止</button></div></header>
-<nav id=filters></nav><nav id=animals></nav><aside id=basis hidden><b>动物通知音 · 30 段</b>　按推荐顺序排列，各组沿用总编号。优先选起音快、背景轻、节奏清楚的片段，再考虑音高和反复听的舒适度。<br>参考 <a href="https://www.abc.net.au/news/science/2023-08-18/australias-favourite-animal-sound-count-down-live-updates/102736618" target="_blank">澳大利亚 ABC 公众票选</a>，班卓蛙类第 7，蝉类第 10。这里用不同录音，编号为个人推荐顺序。<br>全部保留原速，做了滤波、降噪和音量平衡。A01 把同段录音里的五声接在一起。部分野外录音仍有环境声。</aside><aside id=savedNote hidden>仓库收藏 · 14 段　这里固定显示下载时的清单，星号代表你本机的选择。</aside><aside id=cuckooNote hidden><b>四声杜鹃 · 快快布谷</b>　C02 和 C03 各有两组四声，第四声较低。B15、C01 是双音大杜鹃，可对比试听。</aside><aside id=note><b>欧洲鸟鸣悦耳度 · 前 20 种</b>　满分 5 分，按均分排序，同分并列。<br>德国研究中，84 位听众评价了 123 种欧洲鸟鸣。结果仅代表此次研究，暂无全球公认榜单。<br>原第 63 段有乌鸫，其余 19 种为新增。这里用同种鸟的公开录音试听，分数对应论文原样本。　<a target="_blank" href="https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2026.1794594/full">研究原文</a> · <a target="_blank" href="https://doi.org/10.3389/fbirs.2026.1794594.s001">评分附表</a></aside><div id=empty hidden>点鸟名旁的星号，把喜欢的鸟鸣放到这里。</div><section id=grid></section><footer><b id=list></b><button id=copy>复制备选编号</button></footer><p id=msg></p><small>首次打开默认勾选仓库收藏，之后的星标修改仅保存在本机。研究榜录音来自 Wikimedia Commons，剪辑版沿用各原录音许可，详见下方署名。新西兰录音 © Crown Copyright · Department of Conservation (NZ) · <a target="_blank" href="https://www.doc.govt.nz/nature/native-animals/birds/bird-songs-and-calls/">新西兰自然保护部原始录音</a>，已截取并平衡音量。</small><details><summary>音源、作者与许可 · 所有片段均经过截取、滤波与音量平衡</summary><div id=source></div></details></main>
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}nav button{padding:8px 12px;border-radius:18px;background:#e0e9e5;font-size:14px}nav .active{color:white;background:#18695b}.tile[hidden]{display:none}header{background:#f2f4f1;position:sticky;top:0;z-index:4;padding:12px 0;margin-bottom:6px}main{padding-top:8px}#empty{padding:12px} .on{outline:2px solid #86dab2}aside{font-size:13px;line-height:1.8;color:#365954;margin-bottom:14px;padding:12px 16px;background:#e1eee7;border-radius:12px}em{font-size:12px;font-weight:500;font-style:normal;color:#087364;margin-left:10px;display:inline-block}.on em{color:#91eed1}nav button:first-child{font-weight:700}nav{gap:5px}nav button{font-size:13px;padding:8px 10px}.tile.pick:not(.on){background:#f3edff;border-color:#b59be4}.pick:not(.on) .round{background:#7043b8;color:white}.pick:not(.on) .wave i{background:#ac92d9}.why{font-size:12px;color:#64359f;margin-top:5px}.on .why{color:#e4cdff}nav button:first-child{color:#6533a8;background:#eee4ff}nav button:first-child.active{background:#693da8;color:white}.pick.on{outline:3px solid #b18af2}.tile:not(.pick) .why{display:none}.callwhy{font-size:12px;color:#446965;margin-top:5px}.on .callwhy{color:#c1ebdf}#animals{border-top:1px solid #d6dfda;padding-top:12px}#animals button:first-child{color:#13675a;background:#d3ebe1}#animals button.active{background:#18695b;color:white}#sim{border:1px solid #c7ddd5;background:#fff;border-radius:15px;padding:10px 16px;margin:0 0 14px;color:#163f3b;line-height:1.6}
+#sim summary{font-weight:650;font-size:15px}#simState{font-size:12px;color:#237768;margin-left:12px;font-weight:500}
+#simFields{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:12px 0 8px}
+#simFields label{display:grid;gap:4px;font-size:12px;color:#466b61;max-width:100%}
+#simFields select,#launch{font:inherit;font-size:14px;height:38px;border-radius:9px;padding:0 10px;background:#f2f6f3;border:1px solid #cbdcd4;color:#173f41;max-width:100%;min-width:0}
+#launch{background:#18695b;color:white;font-weight:600;cursor:pointer;padding:0 17px}
+#launch.running{background:#953e32}#level{accent-color:#18695b;width:110px;height:32px}
+#simLog{font-size:13px;color:#194f4a;padding-left:24px;margin:6px 0 0}
+#simLog:empty{display:none}#simLog li{padding:2px}#simLog li:first-child{font-weight:600}
+@media(max-width:600px){#simFields label:first-child{width:100%}#simState{display:block;margin:2px 0 0}}</style><main><header><div><small>CODEX　 /　86 段鸟鸣　＋　30 段动物声音</small><h1>鸟鸣试听室</h1><div class=muted>浅紫色是推荐，☆ 是你的收藏。点鸟名试听，或点「本组连播」。</div></div><div class=ctrl><button id=all>▶　本组连播</button><button id=stop>■　停止</button></div></header>
+<details id="sim"><summary>真实通知模拟<span id="simState" role="status">随机间隔 · 点击设置</span></summary>
+<div id="simFields">
+<label>模拟声音<select id="pool"><option value="stars">我的收藏 · 随机</option><option value="group">当前分组 · 随机</option><optgroup id="single" label="固定一条"></optgroup></select></label>
+<label>随机间隔<select id="range"><option value="5,10">5–10 秒 · 快速体验</option><option value="30,90" selected>30–90 秒</option><option value="120,300">2–5 分钟</option><option value="300,900">5–15 分钟</option></select></label>
+<label>次数<select id="rounds"><option>1</option><option selected>3</option><option>5</option><option>10</option></select></label>
+<label><span>模拟音量　<output id="percent">50%</output></span><input aria-label="模拟音量" id="level" type="range" min="0" max="100" value="50"></label>
+<button id="launch">开始模拟</button></div>
+<div class="muted">首次响铃也会随机等待。请保持网页打开，后台或锁屏可能延迟。切换分组、手动播放或按 Esc 可结束模拟。</div>
+<ol id="simLog" aria-label="本轮响铃记录"></ol></details><nav id=filters></nav><nav id=animals></nav><aside id=basis hidden><b>动物通知音 · 30 段</b>　按推荐顺序排列，各组沿用总编号。优先选起音快、背景轻、节奏清楚的片段，再考虑音高和反复听的舒适度。<br>参考 <a href="https://www.abc.net.au/news/science/2023-08-18/australias-favourite-animal-sound-count-down-live-updates/102736618" target="_blank">澳大利亚 ABC 公众票选</a>，班卓蛙类第 7，蝉类第 10。这里用不同录音，编号为个人推荐顺序。<br>全部保留原速，做了滤波、降噪和音量平衡。A01 把同段录音里的五声接在一起。部分野外录音仍有环境声。</aside><aside id=savedNote hidden>仓库收藏 · 14 段　这里固定显示下载时的清单，星号代表你本机的选择。</aside><aside id=cuckooNote hidden><b>四声杜鹃 · 快快布谷</b>　C02 和 C03 各有两组四声，第四声较低。B15、C01 是双音大杜鹃，可对比试听。</aside><aside id=note><b>欧洲鸟鸣悦耳度 · 前 20 种</b>　满分 5 分，按均分排序，同分并列。<br>德国研究中，84 位听众评价了 123 种欧洲鸟鸣。结果仅代表此次研究，暂无全球公认榜单。<br>原第 63 段有乌鸫，其余 19 种为新增。这里用同种鸟的公开录音试听，分数对应论文原样本。　<a target="_blank" href="https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2026.1794594/full">研究原文</a> · <a target="_blank" href="https://doi.org/10.3389/fbirs.2026.1794594.s001">评分附表</a></aside><div id=empty hidden>点鸟名旁的星号，把喜欢的鸟鸣放到这里。</div><section id=grid></section><footer><b id=list></b><button id=copy>复制备选编号</button></footer><p id=msg></p><small>首次打开默认勾选仓库收藏，之后的星标修改仅保存在本机。研究榜录音来自 Wikimedia Commons，剪辑版沿用各原录音许可，详见下方署名。新西兰录音 © Crown Copyright · Department of Conservation (NZ) · <a target="_blank" href="https://www.doc.govt.nz/nature/native-animals/birds/bird-songs-and-calls/">新西兰自然保护部原始录音</a>，已截取并平衡音量。</small><details><summary>音源、作者与许可 · 所有片段均经过截取、滤波与音量平衡</summary><div id=source></div></details></main>
 <script>
 const D=[
  {
@@ -9908,13 +9925,91 @@ const D=[
   "file": "audio/C03.mp3"
  }
 ],$=s=>document.getElementById(s),a=new Audio();const saved=["03", "05", "13", "14", "31", "38", "42", "A03", "A11", "A15", "A22", "A25", "B08", "C02"];let idx=-1,seq=false,selected=new Set(saved),key='nzbirds63-v1';try{selected=new Set(JSON.parse(localStorage.getItem(key)??JSON.stringify(saved)))}catch{}
-D.forEach((d,i)=>{let el=document.createElement('article');el.className='tile';el.innerHTML='<button class="play" aria-label="播放 '+d.title+'"><span class="round">▶</span><div class="mid"><div class="name"><span class="num">'+d.num+'</span>'+d.title+(d.rank?'<em>'+d.rank+' 名 · '+d.score+' 分</em>':'')+'</div><div class="wave">'+d.bars.map(h=>'<i style="height:'+h+'px"></i>').join('')+'</div>' +(d.animal?'<div class="callwhy">'+d.reason+'</div>':'')+(d.pick?'<div class="why">推荐 · '+d.pick+'</div>':'')+'</div><small>'+d.duration.toFixed(2)+' 秒</small></button><button class="star" aria-label="收藏 '+d.title+'">☆</button>';el.querySelector('.play').onclick=()=>idx===i?stopSound():play(i,false);el.querySelector('.star').onclick=()=>{selected.has(d.num)?selected.delete(d.num):selected.add(d.num);update();try{localStorage.setItem(key,JSON.stringify([...selected]))}catch{}};$('grid').append(el);$('source').innerHTML+='<div>'+d.num+'　'+d.description+'　'+d.src.map(x=>'<a target="_blank" rel="noreferrer" href="'+x.url+'">'+x.artist+'</a>').join(' / ')+'</div>'});
+D.forEach((d,i)=>{let el=document.createElement('article');el.className='tile';el.innerHTML='<button class="play" aria-label="播放 '+d.title+'"><span class="round">▶</span><div class="mid"><div class="name"><span class="num">'+d.num+'</span>'+d.title+(d.rank?'<em>'+d.rank+' 名 · '+d.score+' 分</em>':'')+'</div><div class="wave">'+d.bars.map(h=>'<i style="height:'+h+'px"></i>').join('')+'</div>' +(d.animal?'<div class="callwhy">'+d.reason+'</div>':'')+(d.pick?'<div class="why">推荐 · '+d.pick+'</div>':'')+'</div><small>'+d.duration.toFixed(2)+' 秒</small></button><button class="star" aria-label="收藏 '+d.title+'">☆</button>';el.querySelector('.play').onclick=()=>idx===i?stopSound():play(i,false);el.querySelector('.star').onclick=()=>{selected.has(d.num)?selected.delete(d.num):selected.add(d.num);optionsForSimulation();update();try{localStorage.setItem(key,JSON.stringify([...selected]))}catch{}};$('grid').append(el);$('source').innerHTML+='<div>'+d.num+'　'+d.description+'　'+d.src.map(x=>'<a target="_blank" rel="noreferrer" href="'+x.url+'">'+x.artist+'</a>').join(' / ')+'</div>'});
 let group=location.hash==='#cuckoo'?'布谷鸟':location.hash==='#saved'?'仓库收藏':location.hash==='#animals'?'动物推荐 30':'推荐 6';const visible=()=>group==='布谷鸟'?['C02','C03','B15','C01'].map(num=>D.findIndex(d=>d.num===num)):D.map((d,i)=>i).filter(i=>(group==='推荐 6'&&D[i].pick)||(group==='新西兰 63'&&i>=20&&i<83)||(group==='动物推荐 30'&&D[i].animal)||(group==='仓库收藏'&&saved.includes(D[i].num))||(group==='★ 收藏'?selected.has(D[i].num):D[i].group===group));for(const g of ['推荐 6','研究榜 TOP 20','新西兰 63',...new Set(D.slice(20,83).map(d=>d.group)),'布谷鸟','仓库收藏','★ 收藏']){const b=document.createElement('button');b.textContent=g;b.onclick=()=>{stopSound();group=g;update()};$('filters').append(b)}
 const animalTabs=['动物推荐 30',...new Set(D.filter(d=>d.animal).map(d=>d.group))];
 for(const g of animalTabs){const b=document.createElement('button');b.textContent=g;b.onclick=()=>{stopSound();group=g;update()};$('animals').append(b)}
 function chosen(){return [...selected].sort().join('、')}
 function update(){$('savedNote').hidden=group!=='仓库收藏';$('cuckooNote').hidden=group!=='布谷鸟';$('basis').hidden=!animalTabs.includes(group);[...$('animals').children].forEach(b=>b.classList.toggle('active',b.textContent===group));$('note').hidden=group!=='研究榜 TOP 20';const ok=visible();$('empty').hidden=ok.length>0;[...$('filters').children].forEach(b=>b.classList.toggle('active',b.textContent===group));[...$('grid').children].forEach((el,i)=>{el.hidden=!ok.includes(i);el.style.order=group==='布谷鸟'?ok.indexOf(i):0;el.classList.toggle('pick',group==='推荐 6'&&!!D[i].pick);let b=el.querySelector('.star'),f=selected.has(D[i].num);el.classList.toggle('on',idx===i);el.querySelector('.round').textContent=idx===i?'■':'▶';b.classList.toggle('fav',f);b.textContent=f?'★':'☆';b.setAttribute('aria-pressed',f)});$('list').textContent='我的备选　'+(chosen()||'尚未选择');$('all').classList.toggle('run',seq);$('all').textContent=seq?'■　结束连播':'▶　本组连播'}
-function stopSound(){a.pause();idx=-1;seq=false;update();$('msg').textContent=''}
-function play(i,auto){a.pause();idx=i;seq=auto;a.src=D[i].file;a.play().catch(e=>{if(e.name!=='AbortError'&&idx===i){stopSound();$('msg').textContent='音频加载失败，请检查网络后重试。'}});update();$('msg').textContent=D[i].num+'　'+D[i].description}
-a.onended=()=>seq&&visible().indexOf(idx)+1<visible().length?play(visible()[visible().indexOf(idx)+1],true):stopSound();a.ontimeupdate=()=>{if(idx>=0) $('grid').children[idx].querySelectorAll('i').forEach((bar,j)=>bar.classList.toggle('passed',j<66*a.currentTime/a.duration))};$('stop').onclick=stopSound;$('all').onclick=()=>seq?stopSound():visible().length&&play(visible()[0],true);$('copy').onclick=async()=>{let t=chosen();if(!t){$('msg').textContent='先点星号选择喜欢的提示音。';return}try{await navigator.clipboard.writeText(t);$('msg').textContent='已复制　'+t}catch{$('msg').textContent='备选编号　'+t}};document.onkeydown=e=>{if(e.key==='Escape')stopSound()};update()
+function stopSound(){stopSim();a.pause();idx=-1;seq=false;update();$('msg').textContent=''}
+function play(i,auto){stopSim();a.pause();idx=i;seq=auto;a.src=D[i].file;a.play().catch(e=>{if(e.name!=='AbortError'&&idx===i){stopSound();$('msg').textContent='音频加载失败，请检查网络后重试。'}});update();$('msg').textContent=D[i].num+'　'+D[i].description}
+a.onended=()=>seq&&visible().indexOf(idx)+1<visible().length?play(visible()[visible().indexOf(idx)+1],true):stopSound();a.ontimeupdate=()=>{if(idx>=0) $('grid').children[idx].querySelectorAll('i').forEach((bar,j)=>bar.classList.toggle('passed',j<66*a.currentTime/a.duration))};$('stop').onclick=stopSound;$('all').onclick=()=>seq?stopSound():visible().length&&play(visible()[0],true);$('copy').onclick=async()=>{let t=chosen();if(!t){$('msg').textContent='先点星号选择喜欢的提示音。';return}try{await navigator.clipboard.writeText(t);$('msg').textContent='已复制　'+t}catch{$('msg').textContent='备选编号　'+t}};
+let ctx, session=null;
+const controls=['pool','range','rounds'];
+function optionsForSimulation(){
+ const prev=$('pool').value;
+ $('single').replaceChildren();
+ const favored=d=>selected.has(d.num);
+ $('pool').options[0].textContent='我的收藏 · 随机（'+D.filter(favored).length+'）';
+ for(const d of [...D].sort((a,b)=>Number(favored(b))-Number(favored(a)))){
+  $('single').append(new Option((favored(d)?'★ ':'')+d.num+' '+d.title,d.num));
+ }
+ $('pool').value=prev||'stars';
+}
+function stopSim(message='已停止'){
+ if(!session)return;
+ const r=session;session=null;
+ if(r.source){r.source.onended=null;r.source.stop()}
+ r.gain.disconnect();
+ $('launch').textContent='开始模拟';$('launch').classList.remove('running');
+ controls.forEach(id=>$(id).disabled=false);
+ $('simState').textContent=message;
+}
+$('level').oninput=()=>{
+ $('percent').textContent=$('level').value+'%';
+ if(session)session.gain.gain.setTargetAtTime(Number($('level').value)/100,ctx.currentTime,.015);
+};
+async function scheduleSim(r){
+ if(session!==r)return;
+ if(!r.bag.length)r.bag=[...r.items];
+ const choices=r.bag.length>1?r.bag.filter(x=>x!==r.last):r.bag;
+ const d=choices[Math.floor(Math.random()*choices.length)];
+ r.bag.splice(r.bag.indexOf(d),1);r.last=d;
+ try{
+  let bytes;
+  if(d.file){
+   const res=await fetch(d.file);
+   if(!res.ok)throw Error();
+   bytes=await res.arrayBuffer();
+  }else bytes=Uint8Array.from(atob(d.data),c=>c.charCodeAt(0)).buffer;
+  const buffer=await ctx.decodeAudioData(bytes);
+  if(session!==r)return;
+  const src=ctx.createBufferSource();src.buffer=buffer;src.connect(r.gain);r.source=src;
+  const delay=r.min+Math.random()*(r.max-r.min);
+  $('simState').textContent='模拟中 · 已完成 '+r.done+' / '+r.count+' · 随机等待';
+  src.onended=()=>{
+   if(session!==r)return;
+   r.source=null;r.done++;
+   const li=document.createElement('li');
+   li.textContent=new Date().toLocaleTimeString('zh-CN',{hour12:false})+'　'+d.num+'　'+d.title;
+   $('simLog').prepend(li);
+   if(r.done===r.count)stopSim('已完成 '+r.count+' 次 · 展开查看记录');
+   else scheduleSim(r);
+  };
+  src.start(ctx.currentTime+delay);
+ }catch{if(session===r)stopSim('音频加载失败 · 请重试')}
+}
+$('launch').onclick=async()=>{
+ if(session){stopSim();return}
+ stopSound();
+ const pool=$('pool').value;
+ const items=pool==='stars'?D.filter(d=>selected.has(d.num)):pool==='group'?visible().map(i=>D[i]):D.filter(d=>d.num===pool);
+ if(!items.length){$('simState').textContent='没有可用声音 · 请先收藏或选择单条';return}
+ const [min,max]=$('range').value.split(',').map(Number);
+ let r;
+ try{
+  ctx??=new (window.AudioContext||window.webkitAudioContext)();
+  r=session={items,min,max,done:0,count:Number($('rounds').value),bag:[],gain:ctx.createGain()};
+  r.gain.gain.value=Number($('level').value)/100;r.gain.connect(ctx.destination);
+  controls.forEach(id=>$(id).disabled=true);
+  $('launch').textContent='结束模拟';$('launch').classList.add('running');
+  $('simLog').replaceChildren();$('simState').textContent='正在准备声音';
+  await ctx.resume();
+  await scheduleSim(r);
+ }catch{if(r&&session===r)stopSim('请允许网页播放声音');else if(!r)$('simState').textContent='浏览器暂不支持模拟'}
+};
+window.addEventListener('pagehide',()=>stopSim());
+optionsForSimulation();
+if(location.hash==='#simulate')$('sim').open=true;
+document.onkeydown=e=>{if(e.key==='Escape')stopSound()};update()
 </script></html>
