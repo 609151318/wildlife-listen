@@ -7,18 +7,20 @@ nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}nav button{padding:8px 1
 #simFields label{display:grid;gap:4px;font-size:12px;color:#466b61;max-width:100%}
 #simFields select,#launch{font:inherit;font-size:14px;height:38px;border-radius:9px;padding:0 10px;background:#f2f6f3;border:1px solid #cbdcd4;color:#173f41;max-width:100%;min-width:0}
 #launch{background:#18695b;color:white;font-weight:600;cursor:pointer;padding:0 17px}
-#launch.running{background:#953e32}#level{accent-color:#18695b;width:110px;height:32px}
+#launch.running{background:#953e32}#range,#level{accent-color:#18695b;width:110px;height:32px}
 #simLog{font-size:13px;color:#194f4a;padding-left:24px;margin:6px 0 0}
 #simLog:empty{display:none}#simLog li{padding:2px}#simLog li:first-child{font-weight:600}
-@media(max-width:600px){#simFields label:first-child{width:100%}#simState{display:block;margin:2px 0 0}}</style><main><header><div><small>CODEX　 /　86 段鸟鸣　＋　30 段动物声音</small><h1>鸟鸣试听室</h1><div class=muted>浅紫色是推荐，☆ 是你的收藏。点鸟名试听，或点「本组连播」。</div></div><div class=ctrl><button id=all>▶　本组连播</button><button id=stop>■　停止</button></div></header>
-<details id="sim"><summary>真实通知模拟<span id="simState" role="status">随机间隔 · 点击设置</span></summary>
+@media(max-width:600px){#simFields label:first-child{width:100%}#simState{display:block;margin:2px 0 0}}#sim.ringing{border-color:#238662;background:#e4f8ec}#sim.ringing summary{color:#12583e}
+#ringBanner{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:12px 21px;border-radius:22px;background:#124739;color:#fff;z-index:8;pointer-events:none;max-width:94vw;width:max-content;box-shadow:0 4px 18px #14353024}
+@media(prefers-reduced-motion:no-preference){#sim.ringing{animation:lightup .85s ease-out}@keyframes lightup{from{box-shadow:0 0 0 5px #49bc8a88;background:#adebc9}to{box-shadow:0 0 0 0 transparent}}}</style><main><header><div><small>CODEX　 /　86 段鸟鸣　＋　30 段动物声音</small><h1>鸟鸣试听室</h1><div class=muted>浅紫色是推荐，☆ 是你的收藏。点鸟名试听，或点「本组连播」。</div></div><div class=ctrl><button id=all>▶　本组连播</button><button id=stop>■　停止</button></div></header>
+<div hidden id="ringBanner"></div><details id="sim"><summary>真实通知模拟<span id="simState" role="status">固定间隔 · 点击设置</span></summary>
 <div id="simFields">
-<label>模拟声音<select id="pool"><option value="stars">我的收藏 · 随机</option><option value="group">当前分组 · 随机</option><optgroup id="single" label="固定一条"></optgroup></select></label>
-<label>随机间隔<select id="range"><option value="5,10">5–10 秒 · 快速体验</option><option value="30,90" selected>30–90 秒</option><option value="120,300">2–5 分钟</option><option value="300,900">5–15 分钟</option></select></label>
+<label>模拟声音<select id="pool"><option value="stars">我的收藏 · 顺序</option><option value="group">当前分组 · 顺序</option><optgroup id="single" label="固定一条"></optgroup></select></label>
+<label><span>固定间隔　<output id="seconds">0 秒</output></span><input aria-label="固定间隔秒数" id="range" type="range" min="0" max="10" step="1" value="0"></label>
 <label>次数<select id="rounds"><option>1</option><option selected>3</option><option>5</option><option>10</option></select></label>
 <label><span>模拟音量　<output id="percent">50%</output></span><input aria-label="模拟音量" id="level" type="range" min="0" max="100" value="50"></label>
 <button id="launch">开始模拟</button></div>
-<div class="muted">首次响铃也会随机等待。请保持网页打开，后台或锁屏可能延迟。切换分组、手动播放或按 Esc 可结束模拟。</div>
+<div class="muted">首次和每段播完后等待相同秒数。零秒直接播放。请保持网页打开，后台或锁屏可能延迟。切换分组、手动播放或按 Esc 可结束模拟。</div>
 <ol id="simLog" aria-label="本轮响铃记录"></ol></details><nav id=filters></nav><nav id=animals></nav><aside id=basis hidden><b>动物通知音 · 30 段</b>　按推荐顺序排列，各组沿用总编号。优先选起音快、背景轻、节奏清楚的片段，再考虑音高和反复听的舒适度。<br>参考 <a href="https://www.abc.net.au/news/science/2023-08-18/australias-favourite-animal-sound-count-down-live-updates/102736618" target="_blank">澳大利亚 ABC 公众票选</a>，班卓蛙类第 7，蝉类第 10。这里用不同录音，编号为个人推荐顺序。<br>全部保留原速，做了滤波、降噪和音量平衡。A01 把同段录音里的五声接在一起。部分野外录音仍有环境声。</aside><aside id=savedNote hidden>仓库收藏 · 14 段　这里固定显示下载时的清单，星号代表你本机的选择。</aside><aside id=cuckooNote hidden><b>四声杜鹃 · 快快布谷</b>　C02 和 C03 各有两组四声，第四声较低。B15、C01 是双音大杜鹃，可对比试听。</aside><aside id=note><b>欧洲鸟鸣悦耳度 · 前 20 种</b>　满分 5 分，按均分排序，同分并列。<br>德国研究中，84 位听众评价了 123 种欧洲鸟鸣。结果仅代表此次研究，暂无全球公认榜单。<br>原第 63 段有乌鸫，其余 19 种为新增。这里用同种鸟的公开录音试听，分数对应论文原样本。　<a target="_blank" href="https://www.frontiersin.org/journals/bird-science/articles/10.3389/fbirs.2026.1794594/full">研究原文</a> · <a target="_blank" href="https://doi.org/10.3389/fbirs.2026.1794594.s001">评分附表</a></aside><div id=empty hidden>点鸟名旁的星号，把喜欢的鸟鸣放到这里。</div><section id=grid></section><footer><b id=list></b><button id=copy>复制备选编号</button></footer><p id=msg></p><small>首次打开默认勾选仓库收藏，之后的星标修改仅保存在本机。研究榜录音来自 Wikimedia Commons，剪辑版沿用各原录音许可，详见下方署名。新西兰录音 © Crown Copyright · Department of Conservation (NZ) · <a target="_blank" href="https://www.doc.govt.nz/nature/native-animals/birds/bird-songs-and-calls/">新西兰自然保护部原始录音</a>，已截取并平衡音量。</small><details><summary>音源、作者与许可 · 所有片段均经过截取、滤波与音量平衡</summary><div id=source></div></details></main>
 <script>
 const D=[
@@ -9940,15 +9942,20 @@ function optionsForSimulation(){
  const prev=$('pool').value;
  $('single').replaceChildren();
  const favored=d=>selected.has(d.num);
- $('pool').options[0].textContent='我的收藏 · 随机（'+D.filter(favored).length+'）';
+ $('pool').options[0].textContent='我的收藏 · 顺序（'+D.filter(favored).length+'）';
  for(const d of [...D].sort((a,b)=>Number(favored(b))-Number(favored(a)))){
   $('single').append(new Option((favored(d)?'★ ':'')+d.num+' '+d.title,d.num));
  }
  $('pool').value=prev||'stars';
 }
+function dim(){
+ $('sim').classList.remove('ringing');
+ $('ringBanner').hidden=true;
+}
+$('range').oninput=()=>$('seconds').textContent=$('range').value+' 秒';
 function stopSim(message='已停止'){
  if(!session)return;
- const r=session;session=null;
+ const r=session;session=null;clearInterval(r.timer);dim();
  if(r.source){r.source.onended=null;r.source.stop()}
  r.gain.disconnect();
  $('launch').textContent='开始模拟';$('launch').classList.remove('running');
@@ -9961,10 +9968,7 @@ $('level').oninput=()=>{
 };
 async function scheduleSim(r){
  if(session!==r)return;
- if(!r.bag.length)r.bag=[...r.items];
- const choices=r.bag.length>1?r.bag.filter(x=>x!==r.last):r.bag;
- const d=choices[Math.floor(Math.random()*choices.length)];
- r.bag.splice(r.bag.indexOf(d),1);r.last=d;
+ const d=r.items[r.done%r.items.length];
  try{
   let bytes;
   if(d.file){
@@ -9975,18 +9979,30 @@ async function scheduleSim(r){
   const buffer=await ctx.decodeAudioData(bytes);
   if(session!==r)return;
   const src=ctx.createBufferSource();src.buffer=buffer;src.connect(r.gain);r.source=src;
-  const delay=r.min+Math.random()*(r.max-r.min);
-  $('simState').textContent='模拟中 · 已完成 '+r.done+' / '+r.count+' · 随机等待';
+  const when=ctx.currentTime+r.delay;
+  function tick(){
+   if(session!==r||src!==r.source)return;
+   const left=Math.ceil(when-ctx.currentTime);
+   if(left>0){
+    $('simState').textContent='已启动 · '+left+' 秒后播放第 '+(r.done+1)+' / '+r.count+' 次';
+    return;
+   }
+   clearInterval(r.timer);
+   $('sim').classList.add('ringing');
+   $('simState').textContent='正在播放 · '+(r.done+1)+' / '+r.count+' · '+d.title;
+   $('ringBanner').textContent='♪　'+d.num+'　'+d.title;
+   $('ringBanner').hidden=false;
+  }
   src.onended=()=>{
    if(session!==r)return;
-   r.source=null;r.done++;
+   clearInterval(r.timer);dim();r.source=null;r.done++;
    const li=document.createElement('li');
    li.textContent=new Date().toLocaleTimeString('zh-CN',{hour12:false})+'　'+d.num+'　'+d.title;
    $('simLog').prepend(li);
    if(r.done===r.count)stopSim('已完成 '+r.count+' 次 · 展开查看记录');
    else scheduleSim(r);
   };
-  src.start(ctx.currentTime+delay);
+  src.start(when);r.timer=setInterval(tick,100);tick();
  }catch{if(session===r)stopSim('音频加载失败 · 请重试')}
 }
 $('launch').onclick=async()=>{
@@ -9995,11 +10011,11 @@ $('launch').onclick=async()=>{
  const pool=$('pool').value;
  const items=pool==='stars'?D.filter(d=>selected.has(d.num)):pool==='group'?visible().map(i=>D[i]):D.filter(d=>d.num===pool);
  if(!items.length){$('simState').textContent='没有可用声音 · 请先收藏或选择单条';return}
- const [min,max]=$('range').value.split(',').map(Number);
+ const delay=Number($('range').value);
  let r;
  try{
   ctx??=new (window.AudioContext||window.webkitAudioContext)();
-  r=session={items,min,max,done:0,count:Number($('rounds').value),bag:[],gain:ctx.createGain()};
+  r=session={items,delay,done:0,count:Number($('rounds').value),gain:ctx.createGain()};
   r.gain.gain.value=Number($('level').value)/100;r.gain.connect(ctx.destination);
   controls.forEach(id=>$(id).disabled=true);
   $('launch').textContent='结束模拟';$('launch').classList.add('running');
